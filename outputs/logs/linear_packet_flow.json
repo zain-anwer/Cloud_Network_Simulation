@@ -1,0 +1,353 @@
+[
+  {
+    "packet_id": 0,
+    "src": "PC2",
+    "dst": "PC1",
+    "size": 1836,
+    "path": [
+      "PC2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 0.0,
+      "arrived": 0.02029376,
+      "delivered": 0.02029376
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 1,
+    "src": "PC2",
+    "dst": "PC1",
+    "size": 1920,
+    "path": [
+      "PC2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 0.1,
+      "arrived": 0.1203072,
+      "delivered": 0.1203072
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 2,
+    "src": "PC2",
+    "dst": "Server1",
+    "size": 2028,
+    "path": [
+      "PC2",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 0.2,
+      "arrived": 0.22535692800000004,
+      "delivered": 0.22535692800000004
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 3,
+    "src": "PC1",
+    "dst": "PC2",
+    "size": 830,
+    "path": [
+      "PC1",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 0.30000000000000004,
+      "arrived": 0.3201328000000001,
+      "delivered": 0.3201328000000001
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 4,
+    "src": "Server1",
+    "dst": "PC2",
+    "size": 1291,
+    "path": [
+      "Server1",
+      "Router2",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 0.4,
+      "arrived": 0.425227216,
+      "delivered": 0.425227216
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 5,
+    "src": "PC1",
+    "dst": "PC2",
+    "size": 1762,
+    "path": [
+      "PC1",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 0.5,
+      "arrived": 0.52028192,
+      "delivered": 0.52028192
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 6,
+    "src": "PC2",
+    "dst": "PC1",
+    "size": 1561,
+    "path": [
+      "PC2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 0.6000000000000001,
+      "arrived": 0.6202497600000001,
+      "delivered": 0.6202497600000001
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 7,
+    "src": "PC2",
+    "dst": "PC1",
+    "size": 1780,
+    "path": [
+      "PC2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 0.7000000000000001,
+      "arrived": 0.7202848000000001,
+      "delivered": 0.7202848000000001
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 8,
+    "src": "PC1",
+    "dst": "PC2",
+    "size": 713,
+    "path": [
+      "PC1",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 0.8,
+      "arrived": 0.82011408,
+      "delivered": 0.82011408
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 9,
+    "src": "PC1",
+    "dst": "PC2",
+    "size": 1777,
+    "path": [
+      "PC1",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 0.9,
+      "arrived": 0.92028432,
+      "delivered": 0.92028432
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 10,
+    "src": "PC1",
+    "dst": "PC2",
+    "size": 673,
+    "path": [
+      "PC1",
+      "Router1",
+      "PC2"
+    ],
+    "timestamps": {
+      "created": 1.0,
+      "arrived": 1.0201076800000002,
+      "delivered": 1.0201076800000002
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 11,
+    "src": "PC1",
+    "dst": "Server1",
+    "size": 1739,
+    "path": [
+      "PC1",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 1.1,
+      "arrived": 1.125306064,
+      "delivered": 1.125306064
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 12,
+    "src": "PC1",
+    "dst": "Server1",
+    "size": 1801,
+    "path": [
+      "PC1",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 1.2000000000000002,
+      "arrived": 1.2253169760000002,
+      "delivered": 1.2253169760000002
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 13,
+    "src": "Server1",
+    "dst": "PC1",
+    "size": 1764,
+    "path": [
+      "Server1",
+      "Router2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 1.3,
+      "arrived": 1.3253104640000002,
+      "delivered": 1.3253104640000002
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 14,
+    "src": "Server1",
+    "dst": "PC1",
+    "size": 1764,
+    "path": [
+      "Server1",
+      "Router2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 1.4000000000000001,
+      "arrived": 1.4253104640000003,
+      "delivered": 1.4253104640000003
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 15,
+    "src": "PC2",
+    "dst": "Server1",
+    "size": 1961,
+    "path": [
+      "PC2",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 1.5,
+      "arrived": 1.5253451359999999,
+      "delivered": 1.5253451359999999
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 16,
+    "src": "PC2",
+    "dst": "Server1",
+    "size": 1286,
+    "path": [
+      "PC2",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 1.6,
+      "arrived": 1.625226336,
+      "delivered": 1.625226336
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 17,
+    "src": "Server1",
+    "dst": "PC1",
+    "size": 1131,
+    "path": [
+      "Server1",
+      "Router2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 1.7000000000000002,
+      "arrived": 1.725199056,
+      "delivered": 1.725199056
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 18,
+    "src": "Server1",
+    "dst": "PC1",
+    "size": 908,
+    "path": [
+      "Server1",
+      "Router2",
+      "Router1",
+      "PC1"
+    ],
+    "timestamps": {
+      "created": 1.8,
+      "arrived": 1.8251598079999998,
+      "delivered": 1.8251598079999998
+    },
+    "current_time": 1.9252177120000002
+  },
+  {
+    "packet_id": 19,
+    "src": "PC2",
+    "dst": "Server1",
+    "size": 1237,
+    "path": [
+      "PC2",
+      "Router1",
+      "Router2",
+      "Server1"
+    ],
+    "timestamps": {
+      "created": 1.9000000000000001,
+      "arrived": 1.9252177120000002,
+      "delivered": 1.9252177120000002
+    },
+    "current_time": 1.9252177120000002
+  }
+]

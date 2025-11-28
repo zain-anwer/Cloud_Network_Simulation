@@ -1,0 +1,718 @@
+[
+  {
+    "packet_id": 0,
+    "src": "Host2",
+    "dst": "Host3",
+    "size": 1989,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 0.0,
+      "arrived": 0.025350064000000002,
+      "delivered": 0.025350064000000002
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 1,
+    "src": "Host3",
+    "dst": "Host2",
+    "size": 1409,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.08,
+      "arrived": 0.10524798399999999,
+      "delivered": 0.10524798399999999
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 2,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 1953,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.16,
+      "arrived": 0.18534372800000004,
+      "delivered": 0.18534372800000004
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 3,
+    "src": "Host3",
+    "dst": "Host2",
+    "size": 701,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.24,
+      "arrived": 0.26512337599999997,
+      "delivered": 0.26512337599999997
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 4,
+    "src": "Host1",
+    "dst": "Host3",
+    "size": 1554,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 0.32,
+      "arrived": 0.34527350400000006,
+      "delivered": 0.34527350400000006
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 5,
+    "src": "Host3",
+    "dst": "Server",
+    "size": 1432,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 0.4,
+      "arrived": 0.420194752,
+      "delivered": 0.420194752
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 6,
+    "src": "Host1",
+    "dst": "Host3",
+    "size": 1874,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 0.48,
+      "arrived": 0.505329824,
+      "delivered": 0.505329824
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 7,
+    "src": "Host3",
+    "dst": "Host1",
+    "size": 1378,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 0.56,
+      "arrived": 0.5852425280000002,
+      "delivered": 0.5852425280000002
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 8,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 2014,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.64,
+      "arrived": 0.6653544640000001,
+      "delivered": 0.6653544640000001
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 9,
+    "src": "Server",
+    "dst": "Host2",
+    "size": 805,
+    "path": [
+      "Server",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.72,
+      "arrived": 0.74010948,
+      "delivered": 0.74010948
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 10,
+    "src": "Host1",
+    "dst": "Server",
+    "size": 535,
+    "path": [
+      "Host1",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 0.8,
+      "arrived": 0.8150642,
+      "delivered": 0.8150642
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 11,
+    "src": "Host2",
+    "dst": "Host3",
+    "size": 2035,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 0.88,
+      "arrived": 0.90535816,
+      "delivered": 0.90535816
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 12,
+    "src": "Server",
+    "dst": "Host2",
+    "size": 1174,
+    "path": [
+      "Server",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 0.96,
+      "arrived": 0.980159664,
+      "delivered": 0.980159664
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 13,
+    "src": "Server",
+    "dst": "Host2",
+    "size": 838,
+    "path": [
+      "Server",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 1.04,
+      "arrived": 1.0601139679999998,
+      "delivered": 1.0601139679999998
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 14,
+    "src": "Host2",
+    "dst": "Server",
+    "size": 1562,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 1.12,
+      "arrived": 1.1402124319999998,
+      "delivered": 1.1402124319999998
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 15,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 805,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 1.2,
+      "arrived": 1.2251416800000001,
+      "delivered": 1.2251416800000001
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 16,
+    "src": "Server",
+    "dst": "Host2",
+    "size": 1172,
+    "path": [
+      "Server",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 1.28,
+      "arrived": 1.3001593919999996,
+      "delivered": 1.3001593919999996
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 17,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 1663,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 1.36,
+      "arrived": 1.3852926879999998,
+      "delivered": 1.3852926879999998
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 18,
+    "src": "Host3",
+    "dst": "Server",
+    "size": 1381,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 1.44,
+      "arrived": 1.4601878159999997,
+      "delivered": 1.4601878159999997
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 19,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 1985,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 1.52,
+      "arrived": 1.5453493599999997,
+      "delivered": 1.5453493599999997
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 20,
+    "src": "Server",
+    "dst": "Host3",
+    "size": 674,
+    "path": [
+      "Server",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 1.6,
+      "arrived": 1.620091664,
+      "delivered": 1.620091664
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 21,
+    "src": "Host1",
+    "dst": "Host3",
+    "size": 1359,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 1.68,
+      "arrived": 1.705239184,
+      "delivered": 1.705239184
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 22,
+    "src": "Host2",
+    "dst": "Host1",
+    "size": 1724,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 1.76,
+      "arrived": 1.7853034239999999,
+      "delivered": 1.7853034239999999
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 23,
+    "src": "Server",
+    "dst": "Host3",
+    "size": 1411,
+    "path": [
+      "Server",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 1.84,
+      "arrived": 1.8601918960000001,
+      "delivered": 1.8601918960000001
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 24,
+    "src": "Host2",
+    "dst": "Server",
+    "size": 1925,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 1.92,
+      "arrived": 1.9402617999999998,
+      "delivered": 1.9402617999999998
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 25,
+    "src": "Server",
+    "dst": "Host1",
+    "size": 1293,
+    "path": [
+      "Server",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 2.0,
+      "arrived": 2.01515516,
+      "delivered": 2.01515516
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 26,
+    "src": "Host1",
+    "dst": "Server",
+    "size": 1811,
+    "path": [
+      "Host1",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 2.08,
+      "arrived": 2.0952173199999997,
+      "delivered": 2.0952173199999997
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 27,
+    "src": "Host2",
+    "dst": "Host3",
+    "size": 1066,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 2.16,
+      "arrived": 2.1851876159999994,
+      "delivered": 2.1851876159999994
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 28,
+    "src": "Server",
+    "dst": "Host2",
+    "size": 1296,
+    "path": [
+      "Server",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 2.24,
+      "arrived": 2.260176256,
+      "delivered": 2.260176256
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 29,
+    "src": "Host3",
+    "dst": "Host2",
+    "size": 1170,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 2.32,
+      "arrived": 2.3452059199999993,
+      "delivered": 2.3452059199999993
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 30,
+    "src": "Host1",
+    "dst": "Host3",
+    "size": 1908,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 2.4,
+      "arrived": 2.4253358079999994,
+      "delivered": 2.4253358079999994
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 31,
+    "src": "Host1",
+    "dst": "Host3",
+    "size": 888,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 2.48,
+      "arrived": 2.5051562879999993,
+      "delivered": 2.5051562879999993
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 32,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 596,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 2.56,
+      "arrived": 2.585104896,
+      "delivered": 2.585104896
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 33,
+    "src": "Host1",
+    "dst": "Host2",
+    "size": 1265,
+    "path": [
+      "Host1",
+      "Router1",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 2.64,
+      "arrived": 2.6652226399999996,
+      "delivered": 2.6652226399999996
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 34,
+    "src": "Host3",
+    "dst": "Host2",
+    "size": 790,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router2",
+      "Host2"
+    ],
+    "timestamps": {
+      "created": 2.72,
+      "arrived": 2.7451390399999998,
+      "delivered": 2.7451390399999998
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 35,
+    "src": "Host3",
+    "dst": "Server",
+    "size": 861,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router1",
+      "Server"
+    ],
+    "timestamps": {
+      "created": 2.8000000000000003,
+      "arrived": 2.8201170959999997,
+      "delivered": 2.8201170959999997
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 36,
+    "src": "Host2",
+    "dst": "Host3",
+    "size": 842,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router3",
+      "Host3"
+    ],
+    "timestamps": {
+      "created": 2.88,
+      "arrived": 2.9051481919999995,
+      "delivered": 2.9051481919999995
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 37,
+    "src": "Host3",
+    "dst": "Host1",
+    "size": 1232,
+    "path": [
+      "Host3",
+      "Router3",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 2.96,
+      "arrived": 2.9852168319999994,
+      "delivered": 2.9852168319999994
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 38,
+    "src": "Host2",
+    "dst": "Host1",
+    "size": 576,
+    "path": [
+      "Host2",
+      "Router2",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 3.04,
+      "arrived": 3.065101376,
+      "delivered": 3.065101376
+    },
+    "current_time": 3.13508352
+  },
+  {
+    "packet_id": 39,
+    "src": "Server",
+    "dst": "Host1",
+    "size": 696,
+    "path": [
+      "Server",
+      "Router1",
+      "Host1"
+    ],
+    "timestamps": {
+      "created": 3.12,
+      "arrived": 3.13508352,
+      "delivered": 3.13508352
+    },
+    "current_time": 3.13508352
+  }
+]

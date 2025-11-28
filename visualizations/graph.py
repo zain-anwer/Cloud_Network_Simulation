@@ -8,7 +8,7 @@ from simulator.topology import Topology;
 
 def makeGraph(topo : Topology):
 
-   G = nx.graph()
+   G = nx.Graph()
 
    for vertex in topo.nodes.values():
       
@@ -24,5 +24,6 @@ def makeGraph(topo : Topology):
         edge.node_b.name,
         bandwidth = edge.bandwidth,
         delay = edge.delay_ms)
+    
    
    return G;

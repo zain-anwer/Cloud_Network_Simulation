@@ -1,4 +1,5 @@
 import yaml
+from simulator.routing import createRoutingTable
 from simulator.link import Link
 from simulator.node import Host, Router
 

@@ -1,0 +1,38 @@
+nodes:
+  # Hosts
+  - name: PC1
+    type: host
+    ip: 10.0.0.1
+  - name: PC2
+    type: host
+    ip: 10.0.0.2
+  - name: Server1
+    type: host
+    ip: 10.0.0.100
+
+  # Routers
+  - name: Router1
+    type: router
+    ip: 10.0.0.254
+  - name: Router2
+    type: router
+    ip: 10.0.1.254
+
+links:
+  # PC → Router1
+  - endpoints: [PC1, Router1]
+    bandwidth: 100
+    delay: 10
+  - endpoints: [PC2, Router1]
+    bandwidth: 100
+    delay: 10
+
+  # Router1 → Router2
+  - endpoints: [Router1, Router2]
+    bandwidth: 500
+    delay: 5
+
+  # Router2 → Server
+  - endpoints: [Router2, Server1]
+    bandwidth: 100
+    delay: 10

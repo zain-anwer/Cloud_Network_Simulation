@@ -1,0 +1,62 @@
+nodes:
+  # Root router
+  - name: RootRouter
+    type: router
+    ip: 192.168.0.254
+
+  # Intermediate routers
+  - name: RouterA
+    type: router
+    ip: 192.168.1.254
+  - name: RouterB
+    type: router
+    ip: 192.168.2.254
+
+  # Hosts
+  - name: Host1
+    type: host
+    ip: 192.168.1.1
+  - name: Host2
+    type: host
+    ip: 192.168.1.2
+  - name: Host3
+    type: host
+    ip: 192.168.2.1
+  - name: Host4
+    type: host
+    ip: 192.168.2.2
+
+  # Server
+  - name: Server
+    type: host
+    ip: 192.168.0.100
+
+links:
+  # Root → Intermediate routers
+  - endpoints: [RootRouter, RouterA]
+    bandwidth: 500
+    delay: 5
+  - endpoints: [RootRouter, RouterB]
+    bandwidth: 500
+    delay: 5
+
+  # RouterA → Hosts
+  - endpoints: [RouterA, Host1]
+    bandwidth: 100
+    delay: 10
+  - endpoints: [RouterA, Host2]
+    bandwidth: 100
+    delay: 10
+
+  # RouterB → Hosts
+  - endpoints: [RouterB, Host3]
+    bandwidth: 100
+    delay: 10
+  - endpoints: [RouterB, Host4]
+    bandwidth: 100
+    delay: 10
+
+  # Root → Server
+  - endpoints: [RootRouter, Server]
+    bandwidth: 500
+    delay: 5
